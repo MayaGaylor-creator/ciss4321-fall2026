@@ -1,0 +1,2 @@
+# Engineering Journal — MayaGaylor-creator
+Nothing has broken while setting this up. I expected the setup process to be difficult and that I would forget a lot of what we went over in class. Specifically, I found the AI-generated instructions confusing, but after a few pass-throughs, I developed my plan and executed it.
